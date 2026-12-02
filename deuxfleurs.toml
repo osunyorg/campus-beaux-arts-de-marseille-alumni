@@ -79,10 +79,6 @@ from = "/vanessa-brito/index.html"
 to = "/equipe/vanessa-brito/"
 
 [[redirects]]
-from = "/francoise-buadas/index.html"
-to = "/equipe/francoise-buadas/"
-
-[[redirects]]
 from = "/equipe/categories/agentes-ifamm/professeures-ifamm/index.html"
 to = "/equipe/categories/professeures-ifamm/"
 
@@ -276,7 +272,7 @@ to = "/equipe/sasha-capitaine/"
 
 [[redirects]]
 from = "/francoise-buadas/programs/index.html"
-to = "/equipe/francoise-buadas/programs/"
+to = ""
 
 [[redirects]]
 from = "/2025-12-04-lalchimie-collective/index.html"
